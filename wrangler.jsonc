@@ -1,0 +1,11 @@
+{
+  "name": "telechargement-pdf",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_name": "telechargement-pdf", "database_id": "97d786c3-0e67-48c3-98d9-755e9f894924" }],
+  "r2_buckets": [{ "binding": "FILES", "bucket_name": "telechargement-pdf-fichiers" }],
+  "ratelimits": [{ "name": "RL", "namespace_id": "4101", "simple": { "limit": 10, "period": 60 } }],
+  "observability": { "enabled": true },
+  "keep_vars": true
+}
